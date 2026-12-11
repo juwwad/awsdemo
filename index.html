@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="Jawad Ahmad — AI, community, and building things for the web.">
+  <title>Jawad Ahmad — AI & Community</title>
+  <style>
+    :root{--paper:#f6f5f1;--ink:#191a17;--muted:#74766f;--line:#deded7;--orange:#ec7211;--green:#47705a;--card:#fffefa;--serif:Georgia,'Times New Roman',serif;--sans:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1100px,calc(100% - 48px));margin:auto}
+    header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:700;letter-spacing:-.04em;font-size:19px}.brand span{color:var(--orange)}nav{display:flex;gap:32px;color:#5d5f59;font-size:13px}nav a:hover,.textlink:hover{color:var(--orange)}.nav-cta{border:1px solid var(--line);border-radius:99px;padding:9px 15px;font-size:12px;transition:.2s}.nav-cta:hover{border-color:var(--orange);color:var(--orange)}
+    .hero{padding:94px 0 76px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:64px}.eyebrow{display:flex;align-items:center;gap:10px;text-transform:uppercase;font-size:10px;letter-spacing:.16em;font-weight:700;color:var(--muted)}.dot{width:7px;height:7px;background:#73a477;border-radius:50%;box-shadow:0 0 0 4px #73a47720}.hero h1{font:500 clamp(49px,7vw,78px)/.99 var(--serif);letter-spacing:-.055em;margin:26px 0 24px}.hero h1 em{font-weight:400;color:var(--orange)}.intro{max-width:500px;color:#62645e;font-size:16px;line-height:1.8}.actions{display:flex;gap:12px;align-items:center;margin-top:29px}.button{display:inline-flex;align-items:center;gap:10px;border-radius:99px;padding:12px 18px;background:var(--ink);color:white;font-size:12px;font-weight:600;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px);background:var(--orange)}.textlink{font-size:12px;font-weight:600;padding:10px 12px}.arrow{font-size:16px;line-height:1}
+    .portrait{position:relative;min-height:330px;display:grid;place-items:center}.portrait-card{width:min(320px,100%);aspect-ratio:1;background:#e9e7df;border-radius:48% 48% 5px 5px;position:relative;overflow:hidden}.sun{position:absolute;width:160px;height:160px;background:#e9bd89;border-radius:50%;top:37px;left:50%;transform:translateX(-50%)}.figure{position:absolute;width:182px;height:194px;background:#313c34;border-radius:90px 90px 20px 20px;bottom:-23px;left:50%;transform:translateX(-50%)}.head{position:absolute;width:91px;height:117px;background:#bd8765;border-radius:47% 47% 45% 45%;top:72px;left:50%;transform:translateX(-50%);z-index:2}.hair{position:absolute;width:97px;height:61px;border-radius:52% 52% 20% 20%;background:#272722;top:67px;left:50%;transform:translateX(-50%);z-index:3}.head:after{content:'';position:absolute;width:13px;height:3px;background:#28221f;border-radius:5px;top:64px;left:25px;box-shadow:29px 0 #28221f}.portrait-note{position:absolute;bottom:16px;right:-18px;background:var(--card);border:1px solid var(--line);padding:10px 14px;border-radius:7px;font-size:11px;color:var(--muted);box-shadow:0 8px 24px #2221}.portrait-note b{color:var(--ink);font-weight:600}
+    .rule{border-top:1px solid var(--line)}.section{padding:72px 0}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:29px}.kicker{font-size:10px;text-transform:uppercase;letter-spacing:.17em;font-weight:700;color:var(--orange);margin-bottom:8px}.section h2{font:500 clamp(31px,4vw,45px)/1.1 var(--serif);letter-spacing:-.04em;margin:0}.section-sub{color:var(--muted);font-size:12px;max-width:280px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}.about-copy{font:18px/1.75 var(--serif);color:#4d4f49}.about-copy p{margin:0 0 16px}.facts{border-top:1px solid var(--line)}.fact{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:12px}.fact span:first-child{color:var(--muted)}.fact span:last-child{font-weight:600}
+    .project{border:1px solid var(--line);background:var(--card);border-radius:9px;overflow:hidden}.project-top{padding:26px 30px 22px;display:flex;justify-content:space-between;align-items:start}.project-title{font:500 24px var(--serif);letter-spacing:-.03em}.project-desc{font-size:12px;color:var(--muted);margin-top:4px}.live-tag{display:flex;gap:7px;align-items:center;border:1px solid var(--line);border-radius:99px;padding:6px 10px;font-size:10px;color:var(--green)}.live-tag i{height:6px;width:6px;background:#5b9b70;border-radius:50%}.arch{padding:13px 28px 30px;background:#f7f6f2;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}.arch-label{font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#92948c;margin-bottom:19px}.flow{display:grid;grid-template-columns:1fr 38px 1.1fr 38px 1fr 38px 1fr;align-items:center;min-width:680px}.node{min-height:98px;border:1px solid #e4e1d9;background:#fffefa;border-radius:7px;padding:13px 12px;position:relative}.node.aws{border-color:#f2c89f}.node-head{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700}.ico{width:25px;height:25px;border-radius:6px;background:#fff0e2;display:grid;place-items:center;color:var(--orange);font-size:12px;font-weight:800}.node-sub{font-size:9px;line-height:1.45;color:#898b84;margin:8px 0 0 33px}.connector{height:1px;background:#d0cec6;position:relative}.connector:after{content:'›';position:absolute;right:8px;top:-11px;color:#999;font-size:18px}.flow-wrap{overflow-x:auto}.services{display:flex;gap:8px;flex-wrap:wrap;padding-top:18px}.service{font-size:9px;color:#696b64;border:1px solid #e2e0d9;border-radius:99px;padding:5px 9px}.service strong{color:#494b45}.project-foot{display:flex;justify-content:space-between;gap:20px;padding:19px 30px;font-size:11px;color:var(--muted)}.project-foot b{color:var(--ink);font-weight:600}.project-foot a{color:var(--orange);font-weight:600}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.value{padding:20px;border:1px solid var(--line);border-radius:7px}.value-num{font:italic 20px var(--serif);color:var(--orange)}.value h3{font:500 18px var(--serif);margin:13px 0 7px}.value p{font-size:11px;color:var(--muted);margin:0;line-height:1.7}
+    .contact{display:flex;justify-content:space-between;align-items:center;padding:34px 0 45px}.contact h2{font:500 34px var(--serif);letter-spacing:-.04em;margin:0}.contact p{margin:6px 0 0;font-size:12px;color:var(--muted)}.contact-links{display:flex;gap:18px;font-size:12px}.contact-links a{border-bottom:1px solid #b8b9b1;padding:4px 0}.contact-links a:hover{border-color:var(--orange);color:var(--orange)}footer{border-top:1px solid var(--line);padding:18px 0 30px;display:flex;justify-content:space-between;font-size:10px;color:#92948c}.aws-mark{color:#62645e}.aws-mark b{color:var(--orange)}
+    @media(max-width:720px){.wrap{width:min(100% - 36px,550px)}header{height:67px}nav{gap:15px}nav a:nth-child(2),nav a:nth-child(3){display:none}.hero{grid-template-columns:1fr;gap:25px;padding:62px 0 52px}.hero h1{font-size:60px}.portrait{min-height:260px}.portrait-card{width:250px}.sun{width:130px;height:130px;top:27px}.head{top:56px}.hair{top:51px}.figure{height:165px;width:160px}.portrait-note{right:max(0px,calc((100% - 300px)/2))}.section{padding:52px 0}.section-head{align-items:start;gap:15px;flex-direction:column}.about-grid{grid-template-columns:1fr;gap:24px}.about-copy{font-size:17px}.project-top{padding:22px 18px}.arch{padding:13px 18px 24px}.project-foot{padding:16px 18px;flex-direction:column;gap:6px}.values{grid-template-columns:1fr}.contact{align-items:start;flex-direction:column;gap:21px}.contact-links{flex-wrap:wrap}footer{gap:10px;flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#home">jawad<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Selected work</a><a href="#approach">Approach</a></nav>
+    <a class="nav-cta" href="#contact">Say hello <span class="arrow">↗</span></a>
+  </header>
+  <main>
+    <section class="hero wrap" id="home">
+      <div><div class="eyebrow"><span class="dot"></span> AI · Community · The web</div>
+        <h1>Making room<br>for <em>what’s next.</em></h1>
+        <p class="intro">I’m Jawad Ahmad — an AI and community builder from Peshawar. I bring curious people together and make useful things for the internet.</p>
+        <div class="actions"><a class="button" href="#work">Explore my work <span class="arrow">↘</span></a><a class="textlink" href="#about">A little about me</a></div>
+      </div>
+      <div class="portrait" aria-label="Illustrated portrait"><div class="portrait-card"><div class="sun"></div><div class="head"></div><div class="hair"></div><div class="figure"></div></div><div class="portrait-note"><b>Peshawar, Pakistan</b><br>Curious by default.</div></div>
+    </section>
+    <div class="rule"></div>
+    <section class="section wrap" id="about">
+      <div class="section-head"><div><div class="kicker">A bit about me</div><h2>People first. Possibility always.</h2></div><div class="section-sub">Building bridges between technology, ideas, and the people who make them matter.</div></div>
+      <div class="about-grid"><div class="about-copy"><p>I believe the best things happen when people feel welcome to ask questions, share what they know, and try something new.</p><p>My work lives where technology meets community — helping ideas find their people, and helping people find the confidence to build.</p></div><div class="facts"><div class="fact"><span>Based in</span><span>Peshawar, Pakistan</span></div><div class="fact"><span>Focused on</span><span>AI &amp; community</span></div><div class="fact"><span>Currently exploring</span><span>Thoughtful tools for the web</span></div><div class="fact"><span>Always up for</span><span>A good conversation</span></div></div></div>
+    </section>
+    <div class="rule"></div>
+    <section class="section wrap" id="work">
+      <div class="section-head"><div><div class="kicker">A demo in the making</div><h2>Small idea. Cloud-sized canvas.</h2></div><div class="section-sub">A portfolio experience, served simply and built to grow.</div></div>
+      <article class="project">
+        <div class="project-top"><div><div class="project-title">A little corner of the internet</div><div class="project-desc">A personal home for ideas, community, and the work in between.</div></div><span class="live-tag"><i></i> AWS demo architecture</span></div>
+        <div class="arch"><div class="arch-label">One page · Global edge · Serverless by design</div><div class="flow-wrap"><div class="flow">
+          <div class="node"><div class="node-head"><span class="ico">U</span>Visitor</div><div class="node-sub">Browser · HTTPS<br>Fast, secure connection</div></div><div class="connector"></div>
+          <div class="node aws"><div class="node-head"><span class="ico">C</span>CloudFront</div><div class="node-sub">Global CDN<br>Edge cache · TLS</div></div><div class="connector"></div>
+          <div class="node aws"><div class="node-head"><span class="ico">S3</span>Amazon S3</div><div class="node-sub">Static site origin<br>Versioned assets</div></div><div class="connector"></div>
+          <div class="node aws"><div class="node-head"><span class="ico">R</span>Route 53</div><div class="node-sub">DNS routing<br>Custom domain</div></div>
+        </div></div>
+          <div class="services"><span class="service"><strong>ACM</strong> · managed TLS</span><span class="service"><strong>WAF</strong> · edge protection</span><span class="service"><strong>CloudWatch</strong> · logs &amp; alarms</span><span class="service"><strong>GitHub Actions</strong> · deploy pipeline</span></div>
+        </div>
+        <div class="project-foot"><span><b>Designed to be:</b> light · resilient · easy to evolve</span><a href="#contact">Talk through the build ↗</a></div>
+      </article>
+    </section>
+    <div class="rule"></div>
+    <section class="section wrap" id="approach">
+      <div class="section-head"><div><div class="kicker">How I like to work</div><h2>Grounded in the human bits.</h2></div></div>
+      <div class="values"><article class="value"><span class="value-num">01</span><h3>Listen closely</h3><p>Start with people’s real needs. The right question is often more useful than a quick answer.</p></article><article class="value"><span class="value-num">02</span><h3>Make it useful</h3><p>Technology should earn its place by making something clearer, kinder, or easier to do.</p></article><article class="value"><span class="value-num">03</span><h3>Build together</h3><p>Good communities make room for different perspectives and leave people stronger.</p></article></div>
+    </section>
+    <div class="rule"></div>
+    <section class="contact wrap" id="contact"><div><h2>Have something in mind?</h2><p>Let’s trade notes and see where a conversation takes us.</p></div><div class="contact-links"><a href="https://juwwad.me" target="_blank" rel="noreferrer">Visit juwwad.me ↗</a></div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year">2026</span> Jawad Ahmad</span><span>Made with curiosity in Peshawar</span><span class="aws-mark">A cloud demo, thoughtfully <b>built.</b></span></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
